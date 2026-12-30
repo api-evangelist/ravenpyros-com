@@ -1,4 +1,4 @@
-# RavenPyros (Godforge)
+# Raven Pyros
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RavenPyros (Godforge) is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ravenpyros.com/
+Raven Pyros (Raven Pyros Gaming, styled RavenPyros) runs ravenpyros.com, an unofficial community fan site and wiki for Godforge, the hero-collector RPG by Fateless Games. The site publishes hero, realm, weapon, armor-set, status-effect and PvE data, tier lists, team-builder and Duels card tools, news and patch notes, a Godforge Companion mobile app for iOS and Android, an AI-assistant (MCP) connection, and the Godforge API: a free, unofficial, read-only REST API for Godforge game data that requires a free API key.
+
+**Areas:** Company · Gaming · Video Games · Game Data · Godforge · Fan Site · Wiki · Read-Only API
+
+## Raven Pyros on APIs.io
+
+Everything profiled for Raven Pyros is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ravenpyros-com/](https://apis.io/providers/ravenpyros-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Raven Pyros Armor Sets API](https://apis.io/apis/ravenpyros-com/ravenpyros-com-armor-sets-api/) — Armor set catalog with set bonus descriptions
+- [Raven Pyros Heroes API](https://apis.io/apis/ravenpyros-com/ravenpyros-com-heroes-api/) — Hero database — stats, skills, effects, ascension, and awakening data
+- [Raven Pyros Imprints API](https://apis.io/apis/ravenpyros-com/ravenpyros-com-imprints-api/) — Hero imprint skills
+- [Raven Pyros Pv E API](https://apis.io/apis/ravenpyros-com/ravenpyros-com-pve-api/) — PvE content areas, sections, stages, and enemy compositions
+- [Raven Pyros Status Effects API](https://apis.io/apis/ravenpyros-com/ravenpyros-com-status-effects-api/) — Status effect definitions and icons
+- [Raven Pyros Weapons API](https://apis.io/apis/ravenpyros-com/ravenpyros-com-weapons-api/) — Weapon catalog with rank scaling and bonus descriptions
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Raven Pyros Agentic Access](https://apis.io/agentic-access/ravenpyros-com/ravenpyros-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Raven Pyros Godforge Api Overlay](https://apis.io/overlays/ravenpyros-com/ravenpyros-com-godforge-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Raven Pyros API Rules](https://apis.io/rules/ravenpyros-com/ravenpyros-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Raven Pyros Authentication](https://apis.io/security/ravenpyros-com/ravenpyros-com-authentication/)
+- [Raven Pyros Domain Security](https://apis.io/security/ravenpyros-com/ravenpyros-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Raven Pyros Scopes](https://apis.io/scopes/ravenpyros-com/ravenpyros-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Raven Pyros Plans Pricing](https://apis.io/plans/ravenpyros-com/ravenpyros-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Raven Pyros Rate Limits](https://apis.io/rate-limits/ravenpyros-com/ravenpyros-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.ravenpyros.com/)
+- [Documentation](https://www.ravenpyros.com/api/docs)
+- [Sign up](https://www.ravenpyros.com/register)
+- [Support](https://www.ravenpyros.com/contact-us)
+- [Blog](https://www.ravenpyros.com/news)
+- [Terms of service](https://www.ravenpyros.com/terms-of-service)
+- [Privacy policy](https://www.ravenpyros.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 52.0** — developing · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 52.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 43.5 |
+| Access clarity | 43.0 |
+
+**Agent readiness 49.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 26.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ravenpyros-com/](https://apis.io/providers/ravenpyros-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Raven Pyros: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ravenpyros-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
